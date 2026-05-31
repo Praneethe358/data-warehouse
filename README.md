@@ -1,6 +1,6 @@
 # E-Commerce Data Warehouse
 
-A production-ready data warehouse built from the Brazilian E-Commerce Public Dataset (Olist). This project demonstrates a complete ETL pipeline, star schema design, data quality checks, orchestration, and analytics .
+A production-ready data warehouse built from the Brazilian E-Commerce Public Dataset (Olist). This project demonstrates a complete ETL pipeline, star schema design, data quality checks, orchestration, and analytics.
 
 ## 📊 Dataset Overview
 
