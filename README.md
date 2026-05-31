@@ -408,7 +408,6 @@ This project is open source and available under the MIT License.
 - **Author:** Praneeth
 - **Email:** praneethpraneeth8888@gmail.com
 - **GitHub:** [@Praneethe358](https://github.com/Praneethe358)
-- **LinkedIn:** [Praneeth Profile](https://linkedin.com/in/praneeth)
 
 ## 🎓 Learning Outcomes
 
@@ -423,7 +422,3 @@ This project demonstrates:
 - ✅ Analytics and visualization
 - ✅ Production-ready data engineering practices
 
----
-
-**Last Updated:** May 31, 2026  
-**Status:** ✅ Production Ready
