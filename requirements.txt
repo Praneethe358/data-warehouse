@@ -1,0 +1,6 @@
+pandas==3.0.3
+sqlalchemy==2.0.50
+psycopg2-binary==2.9.12
+apache-airflow==2.8.1
+apache-airflow-providers-postgres==5.10.0
+python-dotenv==1.0.1

@@ -1,0 +1,6 @@
+FROM postgres:16-alpine
+
+# Copy SQL initialization scripts
+COPY sql/ /docker-entrypoint-initdb.d/
+
+EXPOSE 5432
