@@ -107,32 +107,6 @@ docker-compose ps
 # Password: admin
 ```
 
-### Option 2: Local Setup
-
-```bash
-# 1. Create virtual environment
-python3 -m venv venv
-source venv/bin/activate
-
-# 2. Install dependencies
-pip install -r requirements.txt
-
-# 3. Create PostgreSQL database
-sudo -u postgres psql -c "CREATE DATABASE ecommerce_dw;"
-
-# 4. Create staging tables
-sudo -u postgres psql -d ecommerce_dw -f sql/staging_tables.sql
-
-# 5. Load data
-python etl/load_raw_data.py
-
-# 6. Create warehouse schema
-sudo -u postgres psql -d ecommerce_dw -f sql/warehouse_tables.sql
-
-# 7. Populate dimensions and facts
-sudo -u postgres psql -d ecommerce_dw -f sql/warehouse_tables.sql
-```
-
 ## 📊 Power BI Dashboard Setup
 
 ### Step 1: Install Power BI Desktop
