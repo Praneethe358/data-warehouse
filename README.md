@@ -11,7 +11,7 @@ A production-ready data warehouse built from the Brazilian E-Commerce Public Dat
 - **9 CSV files** (121 MB raw data)
 
 ## 🏗️ Architecture
-
+---
 ```
 Raw Data (CSV)
     ↓
